@@ -28,20 +28,20 @@
             Humidite = humidite;
         }
 
-        public string Nom 
-        { 
+        public string Nom
+        {
             get => _nom;
-            set 
+            set
             {
                 if (string.IsNullOrWhiteSpace(value)) throw new ArgumentNullException("Le nom est null ou vide");
                 if (ContientDesChiffres(value)) throw new ArgumentException("Le nom contient un ou plusieurs chiffres");
 
-                
+
                 _nom = value;
-            } 
+            }
         }
-        public double Temperature 
-        { 
+        public double Temperature
+        {
             get => _temperature;
             set
             {
@@ -50,15 +50,15 @@
                 _temperature = value;
             }
         }
-        public double Humidite 
-        { 
+        public double Humidite
+        {
             get => _humidite;
-            set 
+            set
             {
                 if (value < 0) throw new ArgumentOutOfRangeException("Ne peut pas depasser 0");
                 if (value > 100) throw new ArgumentOutOfRangeException("Ne peut pas depasser 100");
-                _humidite = value; 
-            } 
+                _humidite = value;
+            }
         }
 
         /// <summary>

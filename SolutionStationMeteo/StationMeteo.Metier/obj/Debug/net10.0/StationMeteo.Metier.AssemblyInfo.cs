@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("StationMeteo.Metier")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+804a9737d99f9a04167438bf4434a23046bf04df")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+101507ea16d5476a479ccd9c2b77cf4b47b22f30")]
 [assembly: System.Reflection.AssemblyProductAttribute("StationMeteo.Metier")]
 [assembly: System.Reflection.AssemblyTitleAttribute("StationMeteo.Metier")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

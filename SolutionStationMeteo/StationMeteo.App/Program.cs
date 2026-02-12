@@ -1,4 +1,5 @@
 ﻿using StationMeteo.Metier;
+using System.Linq.Expressions;
 
 namespace StationMeteo.App
 {
@@ -6,9 +7,37 @@ namespace StationMeteo.App
     {
         static void Main(string[] args)
         {
-            string test = "Bonjour";
-            capteurMeteo allo = new capteurMeteo();
-            Console.WriteLine(allo.ContientDesChiffres(test));
+            ///
+            try
+            {
+                capteurMeteo Capteur = new capteurMeteo("Capteur_Nord", 12.5, 45.2);
+            }
+            catch (Exception ex)
+            {
+                throw;
+            }
+
+            try
+            {
+                capteurMeteo Capteur1 = new capteurMeteo("Capteur123");
+            }
+            catch (Exception ex)
+            {
+                throw;
+            }
+
+            try
+            {
+                capteurMeteo Capteur2 = new capteurMeteo("Capteur", 54, -10);
+            }
+            catch (Exception eX)
+            {
+                throw;
+            }
+
+
+
+
 
         }
     }
