@@ -6,6 +6,28 @@
         private double _temperature;
         private double _humidite;
 
+        /// <summary>
+        /// constructeur avec nom
+        /// </summary>
+        /// <param name="nom"></param>
+        public capteurMeteo(string nom)
+        {
+            Nom = nom;
+        }
+
+        /// <summary>
+        /// Constructeur avec nom temperature et humidite
+        /// </summary>
+        /// <param name="nom"></param>
+        /// <param name="temperature"></param>
+        /// <param name="humidite"></param>
+        public capteurMeteo(string nom, double temperature, double humidite)
+        {
+            Nom = nom;
+            Temperature = temperature;
+            Humidite = humidite;
+        }
+
         public string Nom 
         { 
             get => _nom;
