@@ -1,10 +1,15 @@
-﻿namespace StationMeteo.App
+﻿using StationMeteo.Metier;
+
+namespace StationMeteo.App
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            string test = "Bonjour";
+            capteurMeteo allo = new capteurMeteo();
+            Console.WriteLine(allo.ContientDesChiffres(test));
+
         }
     }
 }
