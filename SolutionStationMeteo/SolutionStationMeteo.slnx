@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="StationMeteo.App/StationMeteo.App.csproj" />
+  <Project Path="StationMeteo.Metier/StationMeteo.Metier.csproj" Id="bfe6b0fa-d2a0-45bd-aa15-00f712f94a13" />
 </Solution>

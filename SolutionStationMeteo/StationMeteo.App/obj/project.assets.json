@@ -1,11 +1,30 @@
 {
   "version": 3,
   "targets": {
-    "net10.0": {}
+    "net10.0": {
+      "StationMeteo.Metier/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "compile": {
+          "bin/placeholder/StationMeteo.Metier.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/StationMeteo.Metier.dll": {}
+        }
+      }
+    }
   },
-  "libraries": {},
+  "libraries": {
+    "StationMeteo.Metier/1.0.0": {
+      "type": "project",
+      "path": "../StationMeteo.Metier/StationMeteo.Metier.csproj",
+      "msbuildProject": "../StationMeteo.Metier/StationMeteo.Metier.csproj"
+    }
+  },
   "projectFileDependencyGroups": {
-    "net10.0": []
+    "net10.0": [
+      "StationMeteo.Metier >= 1.0.0"
+    ]
   },
   "packageFolders": {
     "C:\\Users\\simon\\.nuget\\packages\\": {}
@@ -33,7 +52,11 @@
       "frameworks": {
         "net10.0": {
           "targetAlias": "net10.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\simon\\cegep\\Prog2\\stationMeteo\\SolutionStationMeteo\\StationMeteo.Metier\\StationMeteo.Metier.csproj": {
+              "projectPath": "C:\\Users\\simon\\cegep\\Prog2\\stationMeteo\\SolutionStationMeteo\\StationMeteo.Metier\\StationMeteo.Metier.csproj"
+            }
+          }
         }
       },
       "warningProperties": {
