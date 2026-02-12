@@ -34,7 +34,7 @@ namespace StationMeteo.App
             //{
             //    throw;
             //}
-            capteurMeteo capteurTest = new capteurMeteo("capteurTest", 56, 99);
+            capteurMeteo capteurTest = new capteurMeteo("capteurTest", 100, 99);
             Console.WriteLine($"{capteurTest.Nom} >>> temperature: {capteurTest.Temperature} | humidite: {capteurTest.Humidite}");
 
 

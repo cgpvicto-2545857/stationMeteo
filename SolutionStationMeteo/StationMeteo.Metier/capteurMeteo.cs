@@ -27,7 +27,11 @@
             Temperature = temperature;
             Humidite = humidite;
         }
-
+        /// <summary>
+        /// get et set nom 
+        /// lance un argument si nom est null
+        /// lance un argument si nom contient des chiffres
+        /// </summary>
         public string Nom
         {
             get => _nom;
@@ -40,6 +44,11 @@
                 _nom = value;
             }
         }
+        /// <summary>
+        /// get et set Temperature
+        /// si la valeur est plus basse que -60 value = -60
+        /// si la valeur est plus haute que 60 value = 60
+        /// </summary>
         public double Temperature
         {
             get => _temperature;
@@ -50,6 +59,11 @@
                 _temperature = value;
             }
         }
+        /// <summary>
+        /// get et set Humidite
+        /// si value est plus basse que 0 lance un ArgumentOutOfRange
+        /// si value est plus haute que 100 lance un ArgumentOUtOfRange
+        /// </summary>
         public double Humidite
         {
             get => _humidite;
